@@ -1,0 +1,2949 @@
+day_of_week,hour_of_day,category,items_count
+1,0,air fresheners candles,0
+1,0,asian foods,1
+1,0,baby accessories,0
+1,0,baby bath body care,0
+1,0,baby food formula,0
+1,0,bakery desserts,0
+1,0,baking ingredients,0
+1,0,baking supplies decor,0
+1,0,beauty,1
+1,0,beers coolers,0
+1,0,body lotions soap,0
+1,0,bread,0
+1,0,breakfast bakery,0
+1,0,breakfast bars pastries,0
+1,0,bulk dried fruits vegetables,0
+1,0,bulk grains rice dried goods,0
+1,0,buns rolls,0
+1,0,butter,0
+1,0,candy chocolate,0
+1,0,canned fruit applesauce,0
+1,0,canned jarred vegetables,0
+1,0,canned meals beans,0
+1,0,canned meat seafood,1
+1,0,cat food care,0
+1,0,cereal,0
+1,0,chips pretzels,0
+1,0,cleaning products,0
+1,0,cocoa drink mixes,0
+1,0,coffee,0
+1,0,cold flu allergy,0
+1,0,condiments,0
+1,0,cookies cakes,0
+1,0,crackers,0
+1,0,cream,1
+1,0,deodorants,0
+1,0,diapers wipes,0
+1,0,digestion,0
+1,0,dish detergents,0
+1,0,dog food care,0
+1,0,doughs gelatins bake mixes,0
+1,0,dry pasta,1
+1,0,eggs,1
+1,0,energy granola bars,2
+1,0,energy sports drinks,0
+1,0,eye ear care,0
+1,0,facial care,0
+1,0,feminine care,0
+1,0,first aid,0
+1,0,food storage,0
+1,0,fresh dips tapenades,0
+1,0,fresh fruits,10
+1,0,fresh herbs,1
+1,0,fresh pasta,0
+1,0,fresh vegetables,13
+1,0,frozen appetizers sides,0
+1,0,frozen breads doughs,0
+1,0,frozen breakfast,0
+1,0,frozen dessert,0
+1,0,frozen juice,0
+1,0,frozen meals,1
+1,0,frozen meat seafood,0
+1,0,frozen pizza,0
+1,0,frozen produce,0
+1,0,frozen vegan vegetarian,0
+1,0,fruit vegetable snacks,0
+1,0,grains rice dried goods,0
+1,0,granola,2
+1,0,hair care,0
+1,0,honeys syrups nectars,0
+1,0,hot cereal pancake mixes,2
+1,0,hot dogs bacon sausage,0
+1,0,ice cream ice,0
+1,0,ice cream toppings,0
+1,0,indian foods,0
+1,0,instant foods,0
+1,0,juice nectars,1
+1,0,kitchen supplies,0
+1,0,kosher foods,0
+1,0,latino foods,0
+1,0,laundry,0
+1,0,lunch meat,1
+1,0,marinades meat preparation,0
+1,0,meat counter,0
+1,0,milk,1
+1,0,mint gum,0
+1,0,missing,0
+1,0,more household,0
+1,0,muscles joints pain relief,0
+1,0,nuts seeds dried fruit,0
+1,0,oils vinegars,0
+1,0,oral hygiene,0
+1,0,other,0
+1,0,other creams cheeses,0
+1,0,packaged cheese,0
+1,0,packaged meat,0
+1,0,packaged poultry,0
+1,0,packaged produce,0
+1,0,packaged seafood,1
+1,0,packaged vegetables fruits,0
+1,0,paper goods,1
+1,0,pasta sauce,0
+1,0,pickled goods olives,0
+1,0,plates bowls cups flatware,0
+1,0,popcorn jerky,0
+1,0,poultry counter,0
+1,0,prepared meals,0
+1,0,prepared soups salads,1
+1,0,preserved dips spreads,0
+1,0,protein meal replacements,0
+1,0,red wines,0
+1,0,refrigerated,2
+1,0,refrigerated pudding desserts,0
+1,0,salad dressing toppings,0
+1,0,seafood counter,0
+1,0,shave needs,0
+1,0,skin care,2
+1,0,soap,0
+1,0,soft drinks,0
+1,0,soup broth bouillon,0
+1,0,soy lactosefree,2
+1,0,specialty cheeses,0
+1,0,specialty wines champagnes,0
+1,0,spices seasonings,1
+1,0,spirits,0
+1,0,spreads,0
+1,0,tea,0
+1,0,tofu meat alternatives,0
+1,0,tortillas flat bread,0
+1,0,trail mix snack mix,0
+1,0,trash bags liners,0
+1,0,vitamins supplements,0
+1,0,water seltzer sparkling water,1
+1,0,white wines,0
+1,0,yogurt,0
+1,1,air fresheners candles,0
+1,1,asian foods,0
+1,1,baby accessories,0
+1,1,baby bath body care,0
+1,1,baby food formula,0
+1,1,bakery desserts,0
+1,1,baking ingredients,0
+1,1,baking supplies decor,0
+1,1,beauty,0
+1,1,beers coolers,0
+1,1,body lotions soap,0
+1,1,bread,0
+1,1,breakfast bakery,0
+1,1,breakfast bars pastries,0
+1,1,bulk dried fruits vegetables,0
+1,1,bulk grains rice dried goods,0
+1,1,buns rolls,0
+1,1,butter,0
+1,1,candy chocolate,0
+1,1,canned fruit applesauce,0
+1,1,canned jarred vegetables,0
+1,1,canned meals beans,0
+1,1,canned meat seafood,0
+1,1,cat food care,0
+1,1,cereal,0
+1,1,chips pretzels,1
+1,1,cleaning products,0
+1,1,cocoa drink mixes,0
+1,1,coffee,0
+1,1,cold flu allergy,0
+1,1,condiments,1
+1,1,cookies cakes,0
+1,1,crackers,0
+1,1,cream,0
+1,1,deodorants,0
+1,1,diapers wipes,0
+1,1,digestion,0
+1,1,dish detergents,0
+1,1,dog food care,0
+1,1,doughs gelatins bake mixes,0
+1,1,dry pasta,0
+1,1,eggs,0
+1,1,energy granola bars,0
+1,1,energy sports drinks,1
+1,1,eye ear care,0
+1,1,facial care,0
+1,1,feminine care,0
+1,1,first aid,0
+1,1,food storage,0
+1,1,fresh dips tapenades,0
+1,1,fresh fruits,4
+1,1,fresh herbs,0
+1,1,fresh pasta,0
+1,1,fresh vegetables,4
+1,1,frozen appetizers sides,0
+1,1,frozen breads doughs,0
+1,1,frozen breakfast,0
+1,1,frozen dessert,0
+1,1,frozen juice,0
+1,1,frozen meals,0
+1,1,frozen meat seafood,0
+1,1,frozen pizza,0
+1,1,frozen produce,0
+1,1,frozen vegan vegetarian,2
+1,1,fruit vegetable snacks,0
+1,1,grains rice dried goods,0
+1,1,granola,0
+1,1,hair care,0
+1,1,honeys syrups nectars,0
+1,1,hot cereal pancake mixes,0
+1,1,hot dogs bacon sausage,0
+1,1,ice cream ice,0
+1,1,ice cream toppings,0
+1,1,indian foods,0
+1,1,instant foods,0
+1,1,juice nectars,0
+1,1,kitchen supplies,0
+1,1,kosher foods,0
+1,1,latino foods,0
+1,1,laundry,0
+1,1,lunch meat,2
+1,1,marinades meat preparation,0
+1,1,meat counter,0
+1,1,milk,0
+1,1,mint gum,0
+1,1,missing,0
+1,1,more household,0
+1,1,muscles joints pain relief,0
+1,1,nuts seeds dried fruit,4
+1,1,oils vinegars,0
+1,1,oral hygiene,0
+1,1,other,0
+1,1,other creams cheeses,0
+1,1,packaged cheese,1
+1,1,packaged meat,0
+1,1,packaged poultry,0
+1,1,packaged produce,1
+1,1,packaged seafood,0
+1,1,packaged vegetables fruits,6
+1,1,paper goods,1
+1,1,pasta sauce,0
+1,1,pickled goods olives,2
+1,1,plates bowls cups flatware,0
+1,1,popcorn jerky,0
+1,1,poultry counter,0
+1,1,prepared meals,0
+1,1,prepared soups salads,0
+1,1,preserved dips spreads,0
+1,1,protein meal replacements,0
+1,1,red wines,0
+1,1,refrigerated,1
+1,1,refrigerated pudding desserts,0
+1,1,salad dressing toppings,1
+1,1,seafood counter,0
+1,1,shave needs,0
+1,1,skin care,0
+1,1,soap,0
+1,1,soft drinks,0
+1,1,soup broth bouillon,0
+1,1,soy lactosefree,1
+1,1,specialty cheeses,0
+1,1,specialty wines champagnes,0
+1,1,spices seasonings,0
+1,1,spirits,0
+1,1,spreads,0
+1,1,tea,0
+1,1,tofu meat alternatives,0
+1,1,tortillas flat bread,0
+1,1,trail mix snack mix,0
+1,1,trash bags liners,0
+1,1,vitamins supplements,0
+1,1,water seltzer sparkling water,0
+1,1,white wines,0
+1,1,yogurt,0
+1,2,air fresheners candles,0
+1,2,asian foods,0
+1,2,baby accessories,0
+1,2,baby bath body care,0
+1,2,baby food formula,0
+1,2,bakery desserts,0
+1,2,baking ingredients,0
+1,2,baking supplies decor,0
+1,2,beauty,0
+1,2,beers coolers,0
+1,2,body lotions soap,0
+1,2,bread,0
+1,2,breakfast bakery,1
+1,2,breakfast bars pastries,0
+1,2,bulk dried fruits vegetables,0
+1,2,bulk grains rice dried goods,0
+1,2,buns rolls,0
+1,2,butter,0
+1,2,candy chocolate,0
+1,2,canned fruit applesauce,0
+1,2,canned jarred vegetables,0
+1,2,canned meals beans,0
+1,2,canned meat seafood,1
+1,2,cat food care,0
+1,2,cereal,0
+1,2,chips pretzels,0
+1,2,cleaning products,0
+1,2,cocoa drink mixes,0
+1,2,coffee,0
+1,2,cold flu allergy,0
+1,2,condiments,0
+1,2,cookies cakes,0
+1,2,crackers,0
+1,2,cream,0
+1,2,deodorants,0
+1,2,diapers wipes,0
+1,2,digestion,0
+1,2,dish detergents,0
+1,2,dog food care,0
+1,2,doughs gelatins bake mixes,0
+1,2,dry pasta,0
+1,2,eggs,0
+1,2,energy granola bars,0
+1,2,energy sports drinks,0
+1,2,eye ear care,0
+1,2,facial care,0
+1,2,feminine care,0
+1,2,first aid,0
+1,2,food storage,0
+1,2,fresh dips tapenades,0
+1,2,fresh fruits,4
+1,2,fresh herbs,0
+1,2,fresh pasta,0
+1,2,fresh vegetables,9
+1,2,frozen appetizers sides,0
+1,2,frozen breads doughs,0
+1,2,frozen breakfast,0
+1,2,frozen dessert,0
+1,2,frozen juice,0
+1,2,frozen meals,0
+1,2,frozen meat seafood,0
+1,2,frozen pizza,0
+1,2,frozen produce,0
+1,2,frozen vegan vegetarian,0
+1,2,fruit vegetable snacks,0
+1,2,grains rice dried goods,0
+1,2,granola,0
+1,2,hair care,0
+1,2,honeys syrups nectars,0
+1,2,hot cereal pancake mixes,0
+1,2,hot dogs bacon sausage,0
+1,2,ice cream ice,0
+1,2,ice cream toppings,0
+1,2,indian foods,0
+1,2,instant foods,0
+1,2,juice nectars,0
+1,2,kitchen supplies,0
+1,2,kosher foods,0
+1,2,latino foods,0
+1,2,laundry,0
+1,2,lunch meat,0
+1,2,marinades meat preparation,0
+1,2,meat counter,0
+1,2,milk,0
+1,2,mint gum,0
+1,2,missing,0
+1,2,more household,0
+1,2,muscles joints pain relief,0
+1,2,nuts seeds dried fruit,0
+1,2,oils vinegars,0
+1,2,oral hygiene,0
+1,2,other,0
+1,2,other creams cheeses,0
+1,2,packaged cheese,0
+1,2,packaged meat,0
+1,2,packaged poultry,0
+1,2,packaged produce,0
+1,2,packaged seafood,1
+1,2,packaged vegetables fruits,2
+1,2,paper goods,0
+1,2,pasta sauce,0
+1,2,pickled goods olives,0
+1,2,plates bowls cups flatware,0
+1,2,popcorn jerky,0
+1,2,poultry counter,0
+1,2,prepared meals,0
+1,2,prepared soups salads,0
+1,2,preserved dips spreads,0
+1,2,protein meal replacements,0
+1,2,red wines,0
+1,2,refrigerated,0
+1,2,refrigerated pudding desserts,0
+1,2,salad dressing toppings,0
+1,2,seafood counter,0
+1,2,shave needs,0
+1,2,skin care,0
+1,2,soap,0
+1,2,soft drinks,0
+1,2,soup broth bouillon,0
+1,2,soy lactosefree,0
+1,2,specialty cheeses,1
+1,2,specialty wines champagnes,0
+1,2,spices seasonings,0
+1,2,spirits,0
+1,2,spreads,0
+1,2,tea,0
+1,2,tofu meat alternatives,0
+1,2,tortillas flat bread,0
+1,2,trail mix snack mix,0
+1,2,trash bags liners,0
+1,2,vitamins supplements,0
+1,2,water seltzer sparkling water,0
+1,2,white wines,0
+1,2,yogurt,0
+1,5,air fresheners candles,0
+1,5,asian foods,0
+1,5,baby accessories,0
+1,5,baby bath body care,0
+1,5,baby food formula,0
+1,5,bakery desserts,0
+1,5,baking ingredients,0
+1,5,baking supplies decor,0
+1,5,beauty,0
+1,5,beers coolers,0
+1,5,body lotions soap,0
+1,5,bread,0
+1,5,breakfast bakery,0
+1,5,breakfast bars pastries,0
+1,5,bulk dried fruits vegetables,0
+1,5,bulk grains rice dried goods,0
+1,5,buns rolls,0
+1,5,butter,0
+1,5,candy chocolate,0
+1,5,canned fruit applesauce,0
+1,5,canned jarred vegetables,0
+1,5,canned meals beans,0
+1,5,canned meat seafood,0
+1,5,cat food care,0
+1,5,cereal,0
+1,5,chips pretzels,0
+1,5,cleaning products,0
+1,5,cocoa drink mixes,0
+1,5,coffee,0
+1,5,cold flu allergy,0
+1,5,condiments,0
+1,5,cookies cakes,0
+1,5,crackers,1
+1,5,cream,0
+1,5,deodorants,0
+1,5,diapers wipes,0
+1,5,digestion,0
+1,5,dish detergents,0
+1,5,dog food care,0
+1,5,doughs gelatins bake mixes,0
+1,5,dry pasta,0
+1,5,eggs,0
+1,5,energy granola bars,0
+1,5,energy sports drinks,0
+1,5,eye ear care,0
+1,5,facial care,0
+1,5,feminine care,0
+1,5,first aid,0
+1,5,food storage,0
+1,5,fresh dips tapenades,1
+1,5,fresh fruits,6
+1,5,fresh herbs,1
+1,5,fresh pasta,0
+1,5,fresh vegetables,5
+1,5,frozen appetizers sides,0
+1,5,frozen breads doughs,0
+1,5,frozen breakfast,0
+1,5,frozen dessert,0
+1,5,frozen juice,0
+1,5,frozen meals,0
+1,5,frozen meat seafood,0
+1,5,frozen pizza,0
+1,5,frozen produce,2
+1,5,frozen vegan vegetarian,0
+1,5,fruit vegetable snacks,0
+1,5,grains rice dried goods,0
+1,5,granola,0
+1,5,hair care,0
+1,5,honeys syrups nectars,0
+1,5,hot cereal pancake mixes,0
+1,5,hot dogs bacon sausage,1
+1,5,ice cream ice,0
+1,5,ice cream toppings,0
+1,5,indian foods,0
+1,5,instant foods,0
+1,5,juice nectars,0
+1,5,kitchen supplies,0
+1,5,kosher foods,0
+1,5,latino foods,0
+1,5,laundry,0
+1,5,lunch meat,0
+1,5,marinades meat preparation,0
+1,5,meat counter,0
+1,5,milk,1
+1,5,mint gum,0
+1,5,missing,0
+1,5,more household,0
+1,5,muscles joints pain relief,0
+1,5,nuts seeds dried fruit,0
+1,5,oils vinegars,0
+1,5,oral hygiene,0
+1,5,other,0
+1,5,other creams cheeses,0
+1,5,packaged cheese,1
+1,5,packaged meat,0
+1,5,packaged poultry,0
+1,5,packaged produce,0
+1,5,packaged seafood,0
+1,5,packaged vegetables fruits,3
+1,5,paper goods,0
+1,5,pasta sauce,0
+1,5,pickled goods olives,0
+1,5,plates bowls cups flatware,0
+1,5,popcorn jerky,0
+1,5,poultry counter,0
+1,5,prepared meals,0
+1,5,prepared soups salads,0
+1,5,preserved dips spreads,0
+1,5,protein meal replacements,0
+1,5,red wines,0
+1,5,refrigerated,0
+1,5,refrigerated pudding desserts,0
+1,5,salad dressing toppings,0
+1,5,seafood counter,0
+1,5,shave needs,0
+1,5,skin care,0
+1,5,soap,0
+1,5,soft drinks,0
+1,5,soup broth bouillon,0
+1,5,soy lactosefree,1
+1,5,specialty cheeses,0
+1,5,specialty wines champagnes,0
+1,5,spices seasonings,0
+1,5,spirits,0
+1,5,spreads,0
+1,5,tea,0
+1,5,tofu meat alternatives,0
+1,5,tortillas flat bread,0
+1,5,trail mix snack mix,0
+1,5,trash bags liners,0
+1,5,vitamins supplements,0
+1,5,water seltzer sparkling water,0
+1,5,white wines,0
+1,5,yogurt,3
+1,6,air fresheners candles,0
+1,6,asian foods,0
+1,6,baby accessories,0
+1,6,baby bath body care,0
+1,6,baby food formula,0
+1,6,bakery desserts,0
+1,6,baking ingredients,0
+1,6,baking supplies decor,0
+1,6,beauty,0
+1,6,beers coolers,0
+1,6,body lotions soap,0
+1,6,bread,2
+1,6,breakfast bakery,0
+1,6,breakfast bars pastries,0
+1,6,bulk dried fruits vegetables,0
+1,6,bulk grains rice dried goods,0
+1,6,buns rolls,0
+1,6,butter,2
+1,6,candy chocolate,0
+1,6,canned fruit applesauce,0
+1,6,canned jarred vegetables,1
+1,6,canned meals beans,1
+1,6,canned meat seafood,0
+1,6,cat food care,0
+1,6,cereal,0
+1,6,chips pretzels,1
+1,6,cleaning products,0
+1,6,cocoa drink mixes,0
+1,6,coffee,0
+1,6,cold flu allergy,3
+1,6,condiments,0
+1,6,cookies cakes,0
+1,6,crackers,0
+1,6,cream,0
+1,6,deodorants,0
+1,6,diapers wipes,0
+1,6,digestion,0
+1,6,dish detergents,1
+1,6,dog food care,0
+1,6,doughs gelatins bake mixes,0
+1,6,dry pasta,1
+1,6,eggs,1
+1,6,energy granola bars,0
+1,6,energy sports drinks,0
+1,6,eye ear care,0
+1,6,facial care,0
+1,6,feminine care,0
+1,6,first aid,0
+1,6,food storage,0
+1,6,fresh dips tapenades,0
+1,6,fresh fruits,7
+1,6,fresh herbs,0
+1,6,fresh pasta,0
+1,6,fresh vegetables,8
+1,6,frozen appetizers sides,0
+1,6,frozen breads doughs,0
+1,6,frozen breakfast,1
+1,6,frozen dessert,0
+1,6,frozen juice,0
+1,6,frozen meals,0
+1,6,frozen meat seafood,0
+1,6,frozen pizza,0
+1,6,frozen produce,0
+1,6,frozen vegan vegetarian,0
+1,6,fruit vegetable snacks,1
+1,6,grains rice dried goods,0
+1,6,granola,0
+1,6,hair care,0
+1,6,honeys syrups nectars,0
+1,6,hot cereal pancake mixes,0
+1,6,hot dogs bacon sausage,0
+1,6,ice cream ice,3
+1,6,ice cream toppings,0
+1,6,indian foods,0
+1,6,instant foods,0
+1,6,juice nectars,1
+1,6,kitchen supplies,0
+1,6,kosher foods,0
+1,6,latino foods,1
+1,6,laundry,0
+1,6,lunch meat,0
+1,6,marinades meat preparation,0
+1,6,meat counter,0
+1,6,milk,3
+1,6,mint gum,0
+1,6,missing,0
+1,6,more household,0
+1,6,muscles joints pain relief,0
+1,6,nuts seeds dried fruit,0
+1,6,oils vinegars,1
+1,6,oral hygiene,0
+1,6,other,0
+1,6,other creams cheeses,1
+1,6,packaged cheese,0
+1,6,packaged meat,0
+1,6,packaged poultry,0
+1,6,packaged produce,2
+1,6,packaged seafood,0
+1,6,packaged vegetables fruits,4
+1,6,paper goods,0
+1,6,pasta sauce,0
+1,6,pickled goods olives,1
+1,6,plates bowls cups flatware,0
+1,6,popcorn jerky,0
+1,6,poultry counter,0
+1,6,prepared meals,1
+1,6,prepared soups salads,0
+1,6,preserved dips spreads,0
+1,6,protein meal replacements,0
+1,6,red wines,0
+1,6,refrigerated,0
+1,6,refrigerated pudding desserts,0
+1,6,salad dressing toppings,0
+1,6,seafood counter,0
+1,6,shave needs,0
+1,6,skin care,0
+1,6,soap,0
+1,6,soft drinks,0
+1,6,soup broth bouillon,2
+1,6,soy lactosefree,2
+1,6,specialty cheeses,0
+1,6,specialty wines champagnes,0
+1,6,spices seasonings,0
+1,6,spirits,0
+1,6,spreads,2
+1,6,tea,3
+1,6,tofu meat alternatives,0
+1,6,tortillas flat bread,2
+1,6,trail mix snack mix,0
+1,6,trash bags liners,0
+1,6,vitamins supplements,0
+1,6,water seltzer sparkling water,0
+1,6,white wines,0
+1,6,yogurt,0
+1,7,air fresheners candles,1
+1,7,asian foods,2
+1,7,baby accessories,0
+1,7,baby bath body care,0
+1,7,baby food formula,2
+1,7,bakery desserts,0
+1,7,baking ingredients,0
+1,7,baking supplies decor,0
+1,7,beauty,0
+1,7,beers coolers,0
+1,7,body lotions soap,2
+1,7,bread,9
+1,7,breakfast bakery,3
+1,7,breakfast bars pastries,2
+1,7,bulk dried fruits vegetables,0
+1,7,bulk grains rice dried goods,0
+1,7,buns rolls,2
+1,7,butter,2
+1,7,candy chocolate,2
+1,7,canned fruit applesauce,3
+1,7,canned jarred vegetables,2
+1,7,canned meals beans,0
+1,7,canned meat seafood,1
+1,7,cat food care,1
+1,7,cereal,6
+1,7,chips pretzels,6
+1,7,cleaning products,1
+1,7,cocoa drink mixes,0
+1,7,coffee,1
+1,7,cold flu allergy,0
+1,7,condiments,0
+1,7,cookies cakes,0
+1,7,crackers,0
+1,7,cream,1
+1,7,deodorants,0
+1,7,diapers wipes,0
+1,7,digestion,0
+1,7,dish detergents,1
+1,7,dog food care,0
+1,7,doughs gelatins bake mixes,1
+1,7,dry pasta,4
+1,7,eggs,4
+1,7,energy granola bars,7
+1,7,energy sports drinks,0
+1,7,eye ear care,0
+1,7,facial care,0
+1,7,feminine care,0
+1,7,first aid,1
+1,7,food storage,1
+1,7,fresh dips tapenades,3
+1,7,fresh fruits,32
+1,7,fresh herbs,3
+1,7,fresh pasta,2
+1,7,fresh vegetables,34
+1,7,frozen appetizers sides,6
+1,7,frozen breads doughs,0
+1,7,frozen breakfast,4
+1,7,frozen dessert,1
+1,7,frozen juice,0
+1,7,frozen meals,10
+1,7,frozen meat seafood,1
+1,7,frozen pizza,3
+1,7,frozen produce,5
+1,7,frozen vegan vegetarian,2
+1,7,fruit vegetable snacks,1
+1,7,grains rice dried goods,1
+1,7,granola,0
+1,7,hair care,0
+1,7,honeys syrups nectars,1
+1,7,hot cereal pancake mixes,1
+1,7,hot dogs bacon sausage,2
+1,7,ice cream ice,2
+1,7,ice cream toppings,0
+1,7,indian foods,0
+1,7,instant foods,2
+1,7,juice nectars,3
+1,7,kitchen supplies,0
+1,7,kosher foods,0
+1,7,latino foods,5
+1,7,laundry,2
+1,7,lunch meat,3
+1,7,marinades meat preparation,0
+1,7,meat counter,1
+1,7,milk,7
+1,7,mint gum,0
+1,7,missing,2
+1,7,more household,0
+1,7,muscles joints pain relief,0
+1,7,nuts seeds dried fruit,1
+1,7,oils vinegars,1
+1,7,oral hygiene,0
+1,7,other,0
+1,7,other creams cheeses,0
+1,7,packaged cheese,11
+1,7,packaged meat,0
+1,7,packaged poultry,1
+1,7,packaged produce,1
+1,7,packaged seafood,0
+1,7,packaged vegetables fruits,11
+1,7,paper goods,1
+1,7,pasta sauce,3
+1,7,pickled goods olives,0
+1,7,plates bowls cups flatware,0
+1,7,popcorn jerky,1
+1,7,poultry counter,1
+1,7,prepared meals,2
+1,7,prepared soups salads,1
+1,7,preserved dips spreads,1
+1,7,protein meal replacements,1
+1,7,red wines,0
+1,7,refrigerated,2
+1,7,refrigerated pudding desserts,0
+1,7,salad dressing toppings,2
+1,7,seafood counter,0
+1,7,shave needs,0
+1,7,skin care,0
+1,7,soap,1
+1,7,soft drinks,2
+1,7,soup broth bouillon,9
+1,7,soy lactosefree,7
+1,7,specialty cheeses,0
+1,7,specialty wines champagnes,0
+1,7,spices seasonings,0
+1,7,spirits,0
+1,7,spreads,4
+1,7,tea,2
+1,7,tofu meat alternatives,0
+1,7,tortillas flat bread,0
+1,7,trail mix snack mix,0
+1,7,trash bags liners,0
+1,7,vitamins supplements,1
+1,7,water seltzer sparkling water,2
+1,7,white wines,0
+1,7,yogurt,10
+1,8,air fresheners candles,0
+1,8,asian foods,2
+1,8,baby accessories,2
+1,8,baby bath body care,0
+1,8,baby food formula,0
+1,8,bakery desserts,0
+1,8,baking ingredients,3
+1,8,baking supplies decor,0
+1,8,beauty,0
+1,8,beers coolers,0
+1,8,body lotions soap,0
+1,8,bread,12
+1,8,breakfast bakery,6
+1,8,breakfast bars pastries,1
+1,8,bulk dried fruits vegetables,0
+1,8,bulk grains rice dried goods,0
+1,8,buns rolls,0
+1,8,butter,2
+1,8,candy chocolate,7
+1,8,canned fruit applesauce,0
+1,8,canned jarred vegetables,4
+1,8,canned meals beans,4
+1,8,canned meat seafood,0
+1,8,cat food care,21
+1,8,cereal,11
+1,8,chips pretzels,10
+1,8,cleaning products,5
+1,8,cocoa drink mixes,0
+1,8,coffee,7
+1,8,cold flu allergy,0
+1,8,condiments,1
+1,8,cookies cakes,3
+1,8,crackers,5
+1,8,cream,8
+1,8,deodorants,1
+1,8,diapers wipes,0
+1,8,digestion,0
+1,8,dish detergents,1
+1,8,dog food care,2
+1,8,doughs gelatins bake mixes,1
+1,8,dry pasta,4
+1,8,eggs,6
+1,8,energy granola bars,3
+1,8,energy sports drinks,3
+1,8,eye ear care,0
+1,8,facial care,0
+1,8,feminine care,0
+1,8,first aid,0
+1,8,food storage,1
+1,8,fresh dips tapenades,4
+1,8,fresh fruits,85
+1,8,fresh herbs,3
+1,8,fresh pasta,0
+1,8,fresh vegetables,43
+1,8,frozen appetizers sides,7
+1,8,frozen breads doughs,0
+1,8,frozen breakfast,2
+1,8,frozen dessert,0
+1,8,frozen juice,0
+1,8,frozen meals,3
+1,8,frozen meat seafood,0
+1,8,frozen pizza,1
+1,8,frozen produce,12
+1,8,frozen vegan vegetarian,0
+1,8,fruit vegetable snacks,1
+1,8,grains rice dried goods,2
+1,8,granola,1
+1,8,hair care,0
+1,8,honeys syrups nectars,1
+1,8,hot cereal pancake mixes,5
+1,8,hot dogs bacon sausage,1
+1,8,ice cream ice,1
+1,8,ice cream toppings,0
+1,8,indian foods,0
+1,8,instant foods,1
+1,8,juice nectars,2
+1,8,kitchen supplies,0
+1,8,kosher foods,0
+1,8,latino foods,0
+1,8,laundry,3
+1,8,lunch meat,3
+1,8,marinades meat preparation,0
+1,8,meat counter,1
+1,8,milk,14
+1,8,mint gum,0
+1,8,missing,2
+1,8,more household,0
+1,8,muscles joints pain relief,1
+1,8,nuts seeds dried fruit,6
+1,8,oils vinegars,6
+1,8,oral hygiene,1
+1,8,other,0
+1,8,other creams cheeses,2
+1,8,packaged cheese,13
+1,8,packaged meat,0
+1,8,packaged poultry,0
+1,8,packaged produce,11
+1,8,packaged seafood,0
+1,8,packaged vegetables fruits,27
+1,8,paper goods,5
+1,8,pasta sauce,1
+1,8,pickled goods olives,1
+1,8,plates bowls cups flatware,1
+1,8,popcorn jerky,1
+1,8,poultry counter,0
+1,8,prepared meals,0
+1,8,prepared soups salads,1
+1,8,preserved dips spreads,0
+1,8,protein meal replacements,0
+1,8,red wines,0
+1,8,refrigerated,12
+1,8,refrigerated pudding desserts,0
+1,8,salad dressing toppings,2
+1,8,seafood counter,0
+1,8,shave needs,0
+1,8,skin care,0
+1,8,soap,0
+1,8,soft drinks,5
+1,8,soup broth bouillon,4
+1,8,soy lactosefree,14
+1,8,specialty cheeses,0
+1,8,specialty wines champagnes,0
+1,8,spices seasonings,0
+1,8,spirits,0
+1,8,spreads,1
+1,8,tea,3
+1,8,tofu meat alternatives,1
+1,8,tortillas flat bread,2
+1,8,trail mix snack mix,0
+1,8,trash bags liners,0
+1,8,vitamins supplements,2
+1,8,water seltzer sparkling water,22
+1,8,white wines,0
+1,8,yogurt,16
+1,9,air fresheners candles,1
+1,9,asian foods,6
+1,9,baby accessories,0
+1,9,baby bath body care,0
+1,9,baby food formula,7
+1,9,bakery desserts,0
+1,9,baking ingredients,2
+1,9,baking supplies decor,0
+1,9,beauty,1
+1,9,beers coolers,0
+1,9,body lotions soap,1
+1,9,bread,8
+1,9,breakfast bakery,4
+1,9,breakfast bars pastries,1
+1,9,bulk dried fruits vegetables,0
+1,9,bulk grains rice dried goods,0
+1,9,buns rolls,2
+1,9,butter,2
+1,9,candy chocolate,1
+1,9,canned fruit applesauce,1
+1,9,canned jarred vegetables,1
+1,9,canned meals beans,3
+1,9,canned meat seafood,2
+1,9,cat food care,1
+1,9,cereal,22
+1,9,chips pretzels,15
+1,9,cleaning products,1
+1,9,cocoa drink mixes,0
+1,9,coffee,9
+1,9,cold flu allergy,0
+1,9,condiments,4
+1,9,cookies cakes,6
+1,9,crackers,5
+1,9,cream,4
+1,9,deodorants,0
+1,9,diapers wipes,0
+1,9,digestion,0
+1,9,dish detergents,1
+1,9,dog food care,3
+1,9,doughs gelatins bake mixes,0
+1,9,dry pasta,2
+1,9,eggs,11
+1,9,energy granola bars,10
+1,9,energy sports drinks,2
+1,9,eye ear care,0
+1,9,facial care,0
+1,9,feminine care,0
+1,9,first aid,0
+1,9,food storage,1
+1,9,fresh dips tapenades,6
+1,9,fresh fruits,66
+1,9,fresh herbs,4
+1,9,fresh pasta,0
+1,9,fresh vegetables,57
+1,9,frozen appetizers sides,5
+1,9,frozen breads doughs,0
+1,9,frozen breakfast,11
+1,9,frozen dessert,0
+1,9,frozen juice,0
+1,9,frozen meals,5
+1,9,frozen meat seafood,2
+1,9,frozen pizza,4
+1,9,frozen produce,3
+1,9,frozen vegan vegetarian,5
+1,9,fruit vegetable snacks,5
+1,9,grains rice dried goods,1
+1,9,granola,4
+1,9,hair care,1
+1,9,honeys syrups nectars,2
+1,9,hot cereal pancake mixes,3
+1,9,hot dogs bacon sausage,6
+1,9,ice cream ice,7
+1,9,ice cream toppings,0
+1,9,indian foods,0
+1,9,instant foods,8
+1,9,juice nectars,7
+1,9,kitchen supplies,0
+1,9,kosher foods,0
+1,9,latino foods,3
+1,9,laundry,2
+1,9,lunch meat,9
+1,9,marinades meat preparation,0
+1,9,meat counter,2
+1,9,milk,20
+1,9,mint gum,1
+1,9,missing,3
+1,9,more household,0
+1,9,muscles joints pain relief,0
+1,9,nuts seeds dried fruit,9
+1,9,oils vinegars,4
+1,9,oral hygiene,0
+1,9,other,2
+1,9,other creams cheeses,2
+1,9,packaged cheese,15
+1,9,packaged meat,1
+1,9,packaged poultry,3
+1,9,packaged produce,9
+1,9,packaged seafood,0
+1,9,packaged vegetables fruits,37
+1,9,paper goods,7
+1,9,pasta sauce,3
+1,9,pickled goods olives,1
+1,9,plates bowls cups flatware,1
+1,9,popcorn jerky,8
+1,9,poultry counter,3
+1,9,prepared meals,1
+1,9,prepared soups salads,0
+1,9,preserved dips spreads,3
+1,9,protein meal replacements,0
+1,9,red wines,0
+1,9,refrigerated,13
+1,9,refrigerated pudding desserts,4
+1,9,salad dressing toppings,2
+1,9,seafood counter,1
+1,9,shave needs,0
+1,9,skin care,0
+1,9,soap,1
+1,9,soft drinks,11
+1,9,soup broth bouillon,8
+1,9,soy lactosefree,18
+1,9,specialty cheeses,0
+1,9,specialty wines champagnes,0
+1,9,spices seasonings,4
+1,9,spirits,1
+1,9,spreads,6
+1,9,tea,13
+1,9,tofu meat alternatives,4
+1,9,tortillas flat bread,2
+1,9,trail mix snack mix,0
+1,9,trash bags liners,0
+1,9,vitamins supplements,0
+1,9,water seltzer sparkling water,24
+1,9,white wines,0
+1,9,yogurt,26
+1,10,air fresheners candles,1
+1,10,asian foods,5
+1,10,baby accessories,0
+1,10,baby bath body care,0
+1,10,baby food formula,7
+1,10,bakery desserts,0
+1,10,baking ingredients,1
+1,10,baking supplies decor,0
+1,10,beauty,0
+1,10,beers coolers,1
+1,10,body lotions soap,2
+1,10,bread,11
+1,10,breakfast bakery,6
+1,10,breakfast bars pastries,1
+1,10,bulk dried fruits vegetables,1
+1,10,bulk grains rice dried goods,0
+1,10,buns rolls,1
+1,10,butter,8
+1,10,candy chocolate,8
+1,10,canned fruit applesauce,0
+1,10,canned jarred vegetables,3
+1,10,canned meals beans,2
+1,10,canned meat seafood,1
+1,10,cat food care,0
+1,10,cereal,4
+1,10,chips pretzels,11
+1,10,cleaning products,3
+1,10,cocoa drink mixes,0
+1,10,coffee,2
+1,10,cold flu allergy,0
+1,10,condiments,8
+1,10,cookies cakes,8
+1,10,crackers,7
+1,10,cream,11
+1,10,deodorants,2
+1,10,diapers wipes,1
+1,10,digestion,1
+1,10,dish detergents,1
+1,10,dog food care,1
+1,10,doughs gelatins bake mixes,1
+1,10,dry pasta,3
+1,10,eggs,6
+1,10,energy granola bars,15
+1,10,energy sports drinks,9
+1,10,eye ear care,0
+1,10,facial care,2
+1,10,feminine care,0
+1,10,first aid,0
+1,10,food storage,1
+1,10,fresh dips tapenades,8
+1,10,fresh fruits,50
+1,10,fresh herbs,4
+1,10,fresh pasta,1
+1,10,fresh vegetables,49
+1,10,frozen appetizers sides,0
+1,10,frozen breads doughs,0
+1,10,frozen breakfast,2
+1,10,frozen dessert,1
+1,10,frozen juice,0
+1,10,frozen meals,12
+1,10,frozen meat seafood,0
+1,10,frozen pizza,5
+1,10,frozen produce,8
+1,10,frozen vegan vegetarian,0
+1,10,fruit vegetable snacks,7
+1,10,grains rice dried goods,1
+1,10,granola,4
+1,10,hair care,0
+1,10,honeys syrups nectars,4
+1,10,hot cereal pancake mixes,7
+1,10,hot dogs bacon sausage,2
+1,10,ice cream ice,1
+1,10,ice cream toppings,0
+1,10,indian foods,0
+1,10,instant foods,1
+1,10,juice nectars,6
+1,10,kitchen supplies,2
+1,10,kosher foods,2
+1,10,latino foods,0
+1,10,laundry,5
+1,10,lunch meat,8
+1,10,marinades meat preparation,0
+1,10,meat counter,0
+1,10,milk,11
+1,10,mint gum,1
+1,10,missing,0
+1,10,more household,0
+1,10,muscles joints pain relief,0
+1,10,nuts seeds dried fruit,10
+1,10,oils vinegars,2
+1,10,oral hygiene,0
+1,10,other,0
+1,10,other creams cheeses,5
+1,10,packaged cheese,14
+1,10,packaged meat,0
+1,10,packaged poultry,2
+1,10,packaged produce,4
+1,10,packaged seafood,0
+1,10,packaged vegetables fruits,30
+1,10,paper goods,8
+1,10,pasta sauce,3
+1,10,pickled goods olives,3
+1,10,plates bowls cups flatware,0
+1,10,popcorn jerky,4
+1,10,poultry counter,3
+1,10,prepared meals,1
+1,10,prepared soups salads,1
+1,10,preserved dips spreads,2
+1,10,protein meal replacements,1
+1,10,red wines,0
+1,10,refrigerated,9
+1,10,refrigerated pudding desserts,0
+1,10,salad dressing toppings,1
+1,10,seafood counter,0
+1,10,shave needs,0
+1,10,skin care,0
+1,10,soap,1
+1,10,soft drinks,10
+1,10,soup broth bouillon,7
+1,10,soy lactosefree,8
+1,10,specialty cheeses,2
+1,10,specialty wines champagnes,0
+1,10,spices seasonings,0
+1,10,spirits,0
+1,10,spreads,12
+1,10,tea,6
+1,10,tofu meat alternatives,6
+1,10,tortillas flat bread,4
+1,10,trail mix snack mix,2
+1,10,trash bags liners,1
+1,10,vitamins supplements,0
+1,10,water seltzer sparkling water,29
+1,10,white wines,0
+1,10,yogurt,24
+1,11,air fresheners candles,0
+1,11,asian foods,3
+1,11,baby accessories,0
+1,11,baby bath body care,0
+1,11,baby food formula,0
+1,11,bakery desserts,1
+1,11,baking ingredients,9
+1,11,baking supplies decor,0
+1,11,beauty,0
+1,11,beers coolers,0
+1,11,body lotions soap,0
+1,11,bread,16
+1,11,breakfast bakery,3
+1,11,breakfast bars pastries,1
+1,11,bulk dried fruits vegetables,1
+1,11,bulk grains rice dried goods,0
+1,11,buns rolls,1
+1,11,butter,0
+1,11,candy chocolate,5
+1,11,canned fruit applesauce,1
+1,11,canned jarred vegetables,3
+1,11,canned meals beans,5
+1,11,canned meat seafood,3
+1,11,cat food care,0
+1,11,cereal,3
+1,11,chips pretzels,7
+1,11,cleaning products,0
+1,11,cocoa drink mixes,0
+1,11,coffee,4
+1,11,cold flu allergy,0
+1,11,condiments,1
+1,11,cookies cakes,6
+1,11,crackers,6
+1,11,cream,5
+1,11,deodorants,1
+1,11,diapers wipes,0
+1,11,digestion,1
+1,11,dish detergents,3
+1,11,dog food care,1
+1,11,doughs gelatins bake mixes,0
+1,11,dry pasta,4
+1,11,eggs,9
+1,11,energy granola bars,5
+1,11,energy sports drinks,1
+1,11,eye ear care,0
+1,11,facial care,0
+1,11,feminine care,0
+1,11,first aid,0
+1,11,food storage,1
+1,11,fresh dips tapenades,4
+1,11,fresh fruits,80
+1,11,fresh herbs,6
+1,11,fresh pasta,0
+1,11,fresh vegetables,50
+1,11,frozen appetizers sides,2
+1,11,frozen breads doughs,0
+1,11,frozen breakfast,3
+1,11,frozen dessert,2
+1,11,frozen juice,1
+1,11,frozen meals,1
+1,11,frozen meat seafood,1
+1,11,frozen pizza,5
+1,11,frozen produce,6
+1,11,frozen vegan vegetarian,0
+1,11,fruit vegetable snacks,2
+1,11,grains rice dried goods,2
+1,11,granola,2
+1,11,hair care,2
+1,11,honeys syrups nectars,0
+1,11,hot cereal pancake mixes,2
+1,11,hot dogs bacon sausage,4
+1,11,ice cream ice,6
+1,11,ice cream toppings,2
+1,11,indian foods,0
+1,11,instant foods,2
+1,11,juice nectars,2
+1,11,kitchen supplies,0
+1,11,kosher foods,0
+1,11,latino foods,2
+1,11,laundry,1
+1,11,lunch meat,7
+1,11,marinades meat preparation,1
+1,11,meat counter,0
+1,11,milk,15
+1,11,mint gum,1
+1,11,missing,2
+1,11,more household,1
+1,11,muscles joints pain relief,1
+1,11,nuts seeds dried fruit,4
+1,11,oils vinegars,2
+1,11,oral hygiene,2
+1,11,other,1
+1,11,other creams cheeses,3
+1,11,packaged cheese,14
+1,11,packaged meat,0
+1,11,packaged poultry,2
+1,11,packaged produce,9
+1,11,packaged seafood,0
+1,11,packaged vegetables fruits,30
+1,11,paper goods,5
+1,11,pasta sauce,3
+1,11,pickled goods olives,1
+1,11,plates bowls cups flatware,0
+1,11,popcorn jerky,3
+1,11,poultry counter,4
+1,11,prepared meals,0
+1,11,prepared soups salads,0
+1,11,preserved dips spreads,3
+1,11,protein meal replacements,0
+1,11,red wines,0
+1,11,refrigerated,13
+1,11,refrigerated pudding desserts,1
+1,11,salad dressing toppings,4
+1,11,seafood counter,0
+1,11,shave needs,0
+1,11,skin care,0
+1,11,soap,1
+1,11,soft drinks,11
+1,11,soup broth bouillon,6
+1,11,soy lactosefree,8
+1,11,specialty cheeses,0
+1,11,specialty wines champagnes,0
+1,11,spices seasonings,1
+1,11,spirits,1
+1,11,spreads,6
+1,11,tea,4
+1,11,tofu meat alternatives,1
+1,11,tortillas flat bread,2
+1,11,trail mix snack mix,2
+1,11,trash bags liners,0
+1,11,vitamins supplements,2
+1,11,water seltzer sparkling water,17
+1,11,white wines,0
+1,11,yogurt,16
+1,12,air fresheners candles,1
+1,12,asian foods,6
+1,12,baby accessories,0
+1,12,baby bath body care,0
+1,12,baby food formula,6
+1,12,bakery desserts,1
+1,12,baking ingredients,3
+1,12,baking supplies decor,0
+1,12,beauty,0
+1,12,beers coolers,0
+1,12,body lotions soap,2
+1,12,bread,8
+1,12,breakfast bakery,2
+1,12,breakfast bars pastries,0
+1,12,bulk dried fruits vegetables,0
+1,12,bulk grains rice dried goods,0
+1,12,buns rolls,0
+1,12,butter,1
+1,12,candy chocolate,0
+1,12,canned fruit applesauce,1
+1,12,canned jarred vegetables,4
+1,12,canned meals beans,2
+1,12,canned meat seafood,0
+1,12,cat food care,3
+1,12,cereal,2
+1,12,chips pretzels,3
+1,12,cleaning products,1
+1,12,cocoa drink mixes,1
+1,12,coffee,5
+1,12,cold flu allergy,0
+1,12,condiments,1
+1,12,cookies cakes,3
+1,12,crackers,5
+1,12,cream,2
+1,12,deodorants,0
+1,12,diapers wipes,0
+1,12,digestion,1
+1,12,dish detergents,0
+1,12,dog food care,0
+1,12,doughs gelatins bake mixes,0
+1,12,dry pasta,3
+1,12,eggs,7
+1,12,energy granola bars,7
+1,12,energy sports drinks,1
+1,12,eye ear care,0
+1,12,facial care,1
+1,12,feminine care,0
+1,12,first aid,0
+1,12,food storage,1
+1,12,fresh dips tapenades,3
+1,12,fresh fruits,44
+1,12,fresh herbs,10
+1,12,fresh pasta,0
+1,12,fresh vegetables,42
+1,12,frozen appetizers sides,5
+1,12,frozen breads doughs,1
+1,12,frozen breakfast,2
+1,12,frozen dessert,0
+1,12,frozen juice,0
+1,12,frozen meals,10
+1,12,frozen meat seafood,0
+1,12,frozen pizza,0
+1,12,frozen produce,7
+1,12,frozen vegan vegetarian,3
+1,12,fruit vegetable snacks,0
+1,12,grains rice dried goods,4
+1,12,granola,1
+1,12,hair care,2
+1,12,honeys syrups nectars,0
+1,12,hot cereal pancake mixes,3
+1,12,hot dogs bacon sausage,4
+1,12,ice cream ice,3
+1,12,ice cream toppings,0
+1,12,indian foods,0
+1,12,instant foods,4
+1,12,juice nectars,5
+1,12,kitchen supplies,0
+1,12,kosher foods,0
+1,12,latino foods,0
+1,12,laundry,0
+1,12,lunch meat,3
+1,12,marinades meat preparation,2
+1,12,meat counter,1
+1,12,milk,9
+1,12,mint gum,0
+1,12,missing,3
+1,12,more household,0
+1,12,muscles joints pain relief,0
+1,12,nuts seeds dried fruit,2
+1,12,oils vinegars,5
+1,12,oral hygiene,0
+1,12,other,0
+1,12,other creams cheeses,1
+1,12,packaged cheese,12
+1,12,packaged meat,0
+1,12,packaged poultry,4
+1,12,packaged produce,3
+1,12,packaged seafood,0
+1,12,packaged vegetables fruits,33
+1,12,paper goods,2
+1,12,pasta sauce,4
+1,12,pickled goods olives,3
+1,12,plates bowls cups flatware,0
+1,12,popcorn jerky,4
+1,12,poultry counter,1
+1,12,prepared meals,1
+1,12,prepared soups salads,0
+1,12,preserved dips spreads,2
+1,12,protein meal replacements,1
+1,12,red wines,0
+1,12,refrigerated,6
+1,12,refrigerated pudding desserts,0
+1,12,salad dressing toppings,1
+1,12,seafood counter,0
+1,12,shave needs,0
+1,12,skin care,1
+1,12,soap,0
+1,12,soft drinks,5
+1,12,soup broth bouillon,8
+1,12,soy lactosefree,7
+1,12,specialty cheeses,3
+1,12,specialty wines champagnes,0
+1,12,spices seasonings,2
+1,12,spirits,0
+1,12,spreads,5
+1,12,tea,0
+1,12,tofu meat alternatives,1
+1,12,tortillas flat bread,3
+1,12,trail mix snack mix,0
+1,12,trash bags liners,2
+1,12,vitamins supplements,1
+1,12,water seltzer sparkling water,15
+1,12,white wines,0
+1,12,yogurt,17
+1,13,air fresheners candles,0
+1,13,asian foods,2
+1,13,baby accessories,0
+1,13,baby bath body care,0
+1,13,baby food formula,5
+1,13,bakery desserts,0
+1,13,baking ingredients,2
+1,13,baking supplies decor,2
+1,13,beauty,0
+1,13,beers coolers,0
+1,13,body lotions soap,1
+1,13,bread,8
+1,13,breakfast bakery,8
+1,13,breakfast bars pastries,2
+1,13,bulk dried fruits vegetables,0
+1,13,bulk grains rice dried goods,0
+1,13,buns rolls,0
+1,13,butter,6
+1,13,candy chocolate,2
+1,13,canned fruit applesauce,3
+1,13,canned jarred vegetables,14
+1,13,canned meals beans,10
+1,13,canned meat seafood,1
+1,13,cat food care,1
+1,13,cereal,8
+1,13,chips pretzels,11
+1,13,cleaning products,7
+1,13,cocoa drink mixes,0
+1,13,coffee,6
+1,13,cold flu allergy,1
+1,13,condiments,2
+1,13,cookies cakes,4
+1,13,crackers,5
+1,13,cream,3
+1,13,deodorants,0
+1,13,diapers wipes,0
+1,13,digestion,2
+1,13,dish detergents,3
+1,13,dog food care,3
+1,13,doughs gelatins bake mixes,4
+1,13,dry pasta,5
+1,13,eggs,5
+1,13,energy granola bars,2
+1,13,energy sports drinks,0
+1,13,eye ear care,0
+1,13,facial care,0
+1,13,feminine care,0
+1,13,first aid,1
+1,13,food storage,4
+1,13,fresh dips tapenades,2
+1,13,fresh fruits,57
+1,13,fresh herbs,6
+1,13,fresh pasta,1
+1,13,fresh vegetables,81
+1,13,frozen appetizers sides,3
+1,13,frozen breads doughs,2
+1,13,frozen breakfast,5
+1,13,frozen dessert,1
+1,13,frozen juice,0
+1,13,frozen meals,1
+1,13,frozen meat seafood,0
+1,13,frozen pizza,0
+1,13,frozen produce,6
+1,13,frozen vegan vegetarian,0
+1,13,fruit vegetable snacks,6
+1,13,grains rice dried goods,4
+1,13,granola,0
+1,13,hair care,1
+1,13,honeys syrups nectars,1
+1,13,hot cereal pancake mixes,0
+1,13,hot dogs bacon sausage,2
+1,13,ice cream ice,7
+1,13,ice cream toppings,0
+1,13,indian foods,0
+1,13,instant foods,7
+1,13,juice nectars,8
+1,13,kitchen supplies,0
+1,13,kosher foods,2
+1,13,latino foods,0
+1,13,laundry,2
+1,13,lunch meat,3
+1,13,marinades meat preparation,1
+1,13,meat counter,2
+1,13,milk,12
+1,13,mint gum,0
+1,13,missing,1
+1,13,more household,0
+1,13,muscles joints pain relief,0
+1,13,nuts seeds dried fruit,5
+1,13,oils vinegars,2
+1,13,oral hygiene,0
+1,13,other,1
+1,13,other creams cheeses,5
+1,13,packaged cheese,12
+1,13,packaged meat,1
+1,13,packaged poultry,3
+1,13,packaged produce,6
+1,13,packaged seafood,0
+1,13,packaged vegetables fruits,36
+1,13,paper goods,8
+1,13,pasta sauce,0
+1,13,pickled goods olives,1
+1,13,plates bowls cups flatware,0
+1,13,popcorn jerky,2
+1,13,poultry counter,2
+1,13,prepared meals,5
+1,13,prepared soups salads,2
+1,13,preserved dips spreads,1
+1,13,protein meal replacements,0
+1,13,red wines,1
+1,13,refrigerated,4
+1,13,refrigerated pudding desserts,0
+1,13,salad dressing toppings,0
+1,13,seafood counter,1
+1,13,shave needs,0
+1,13,skin care,0
+1,13,soap,0
+1,13,soft drinks,5
+1,13,soup broth bouillon,7
+1,13,soy lactosefree,5
+1,13,specialty cheeses,3
+1,13,specialty wines champagnes,0
+1,13,spices seasonings,7
+1,13,spirits,0
+1,13,spreads,4
+1,13,tea,3
+1,13,tofu meat alternatives,1
+1,13,tortillas flat bread,2
+1,13,trail mix snack mix,0
+1,13,trash bags liners,1
+1,13,vitamins supplements,1
+1,13,water seltzer sparkling water,15
+1,13,white wines,0
+1,13,yogurt,17
+1,14,air fresheners candles,1
+1,14,asian foods,4
+1,14,baby accessories,0
+1,14,baby bath body care,0
+1,14,baby food formula,8
+1,14,bakery desserts,1
+1,14,baking ingredients,14
+1,14,baking supplies decor,0
+1,14,beauty,1
+1,14,beers coolers,0
+1,14,body lotions soap,0
+1,14,bread,10
+1,14,breakfast bakery,5
+1,14,breakfast bars pastries,2
+1,14,bulk dried fruits vegetables,0
+1,14,bulk grains rice dried goods,0
+1,14,buns rolls,1
+1,14,butter,10
+1,14,candy chocolate,3
+1,14,canned fruit applesauce,3
+1,14,canned jarred vegetables,7
+1,14,canned meals beans,5
+1,14,canned meat seafood,0
+1,14,cat food care,0
+1,14,cereal,9
+1,14,chips pretzels,11
+1,14,cleaning products,1
+1,14,cocoa drink mixes,1
+1,14,coffee,4
+1,14,cold flu allergy,0
+1,14,condiments,1
+1,14,cookies cakes,3
+1,14,crackers,6
+1,14,cream,7
+1,14,deodorants,0
+1,14,diapers wipes,2
+1,14,digestion,1
+1,14,dish detergents,0
+1,14,dog food care,0
+1,14,doughs gelatins bake mixes,2
+1,14,dry pasta,3
+1,14,eggs,6
+1,14,energy granola bars,16
+1,14,energy sports drinks,1
+1,14,eye ear care,0
+1,14,facial care,0
+1,14,feminine care,0
+1,14,first aid,0
+1,14,food storage,1
+1,14,fresh dips tapenades,6
+1,14,fresh fruits,97
+1,14,fresh herbs,13
+1,14,fresh pasta,0
+1,14,fresh vegetables,65
+1,14,frozen appetizers sides,6
+1,14,frozen breads doughs,0
+1,14,frozen breakfast,3
+1,14,frozen dessert,1
+1,14,frozen juice,0
+1,14,frozen meals,3
+1,14,frozen meat seafood,1
+1,14,frozen pizza,8
+1,14,frozen produce,8
+1,14,frozen vegan vegetarian,0
+1,14,fruit vegetable snacks,6
+1,14,grains rice dried goods,6
+1,14,granola,2
+1,14,hair care,0
+1,14,honeys syrups nectars,0
+1,14,hot cereal pancake mixes,4
+1,14,hot dogs bacon sausage,4
+1,14,ice cream ice,8
+1,14,ice cream toppings,0
+1,14,indian foods,0
+1,14,instant foods,2
+1,14,juice nectars,7
+1,14,kitchen supplies,0
+1,14,kosher foods,0
+1,14,latino foods,1
+1,14,laundry,0
+1,14,lunch meat,6
+1,14,marinades meat preparation,4
+1,14,meat counter,1
+1,14,milk,14
+1,14,mint gum,0
+1,14,missing,5
+1,14,more household,0
+1,14,muscles joints pain relief,0
+1,14,nuts seeds dried fruit,7
+1,14,oils vinegars,5
+1,14,oral hygiene,1
+1,14,other,2
+1,14,other creams cheeses,8
+1,14,packaged cheese,21
+1,14,packaged meat,0
+1,14,packaged poultry,3
+1,14,packaged produce,6
+1,14,packaged seafood,0
+1,14,packaged vegetables fruits,44
+1,14,paper goods,1
+1,14,pasta sauce,4
+1,14,pickled goods olives,2
+1,14,plates bowls cups flatware,0
+1,14,popcorn jerky,7
+1,14,poultry counter,1
+1,14,prepared meals,1
+1,14,prepared soups salads,0
+1,14,preserved dips spreads,5
+1,14,protein meal replacements,0
+1,14,red wines,0
+1,14,refrigerated,11
+1,14,refrigerated pudding desserts,2
+1,14,salad dressing toppings,0
+1,14,seafood counter,2
+1,14,shave needs,0
+1,14,skin care,0
+1,14,soap,0
+1,14,soft drinks,4
+1,14,soup broth bouillon,6
+1,14,soy lactosefree,16
+1,14,specialty cheeses,1
+1,14,specialty wines champagnes,0
+1,14,spices seasonings,1
+1,14,spirits,0
+1,14,spreads,8
+1,14,tea,1
+1,14,tofu meat alternatives,3
+1,14,tortillas flat bread,0
+1,14,trail mix snack mix,1
+1,14,trash bags liners,0
+1,14,vitamins supplements,2
+1,14,water seltzer sparkling water,26
+1,14,white wines,0
+1,14,yogurt,20
+1,15,air fresheners candles,0
+1,15,asian foods,1
+1,15,baby accessories,0
+1,15,baby bath body care,1
+1,15,baby food formula,3
+1,15,bakery desserts,0
+1,15,baking ingredients,8
+1,15,baking supplies decor,0
+1,15,beauty,0
+1,15,beers coolers,1
+1,15,body lotions soap,0
+1,15,bread,5
+1,15,breakfast bakery,5
+1,15,breakfast bars pastries,0
+1,15,bulk dried fruits vegetables,0
+1,15,bulk grains rice dried goods,1
+1,15,buns rolls,2
+1,15,butter,2
+1,15,candy chocolate,7
+1,15,canned fruit applesauce,0
+1,15,canned jarred vegetables,6
+1,15,canned meals beans,5
+1,15,canned meat seafood,1
+1,15,cat food care,4
+1,15,cereal,6
+1,15,chips pretzels,16
+1,15,cleaning products,1
+1,15,cocoa drink mixes,2
+1,15,coffee,2
+1,15,cold flu allergy,1
+1,15,condiments,2
+1,15,cookies cakes,3
+1,15,crackers,8
+1,15,cream,10
+1,15,deodorants,1
+1,15,diapers wipes,0
+1,15,digestion,1
+1,15,dish detergents,4
+1,15,dog food care,1
+1,15,doughs gelatins bake mixes,2
+1,15,dry pasta,2
+1,15,eggs,9
+1,15,energy granola bars,13
+1,15,energy sports drinks,1
+1,15,eye ear care,0
+1,15,facial care,0
+1,15,feminine care,0
+1,15,first aid,0
+1,15,food storage,2
+1,15,fresh dips tapenades,4
+1,15,fresh fruits,68
+1,15,fresh herbs,5
+1,15,fresh pasta,0
+1,15,fresh vegetables,67
+1,15,frozen appetizers sides,5
+1,15,frozen breads doughs,1
+1,15,frozen breakfast,3
+1,15,frozen dessert,0
+1,15,frozen juice,0
+1,15,frozen meals,9
+1,15,frozen meat seafood,1
+1,15,frozen pizza,4
+1,15,frozen produce,9
+1,15,frozen vegan vegetarian,1
+1,15,fruit vegetable snacks,3
+1,15,grains rice dried goods,1
+1,15,granola,3
+1,15,hair care,0
+1,15,honeys syrups nectars,4
+1,15,hot cereal pancake mixes,1
+1,15,hot dogs bacon sausage,6
+1,15,ice cream ice,5
+1,15,ice cream toppings,0
+1,15,indian foods,1
+1,15,instant foods,4
+1,15,juice nectars,11
+1,15,kitchen supplies,0
+1,15,kosher foods,0
+1,15,latino foods,1
+1,15,laundry,3
+1,15,lunch meat,5
+1,15,marinades meat preparation,3
+1,15,meat counter,1
+1,15,milk,13
+1,15,mint gum,0
+1,15,missing,2
+1,15,more household,0
+1,15,muscles joints pain relief,0
+1,15,nuts seeds dried fruit,7
+1,15,oils vinegars,4
+1,15,oral hygiene,2
+1,15,other,0
+1,15,other creams cheeses,3
+1,15,packaged cheese,22
+1,15,packaged meat,1
+1,15,packaged poultry,2
+1,15,packaged produce,7
+1,15,packaged seafood,0
+1,15,packaged vegetables fruits,38
+1,15,paper goods,5
+1,15,pasta sauce,4
+1,15,pickled goods olives,3
+1,15,plates bowls cups flatware,1
+1,15,popcorn jerky,1
+1,15,poultry counter,5
+1,15,prepared meals,0
+1,15,prepared soups salads,5
+1,15,preserved dips spreads,2
+1,15,protein meal replacements,0
+1,15,red wines,0
+1,15,refrigerated,14
+1,15,refrigerated pudding desserts,0
+1,15,salad dressing toppings,2
+1,15,seafood counter,0
+1,15,shave needs,0
+1,15,skin care,0
+1,15,soap,1
+1,15,soft drinks,8
+1,15,soup broth bouillon,6
+1,15,soy lactosefree,15
+1,15,specialty cheeses,3
+1,15,specialty wines champagnes,1
+1,15,spices seasonings,1
+1,15,spirits,3
+1,15,spreads,9
+1,15,tea,6
+1,15,tofu meat alternatives,0
+1,15,tortillas flat bread,5
+1,15,trail mix snack mix,0
+1,15,trash bags liners,0
+1,15,vitamins supplements,0
+1,15,water seltzer sparkling water,19
+1,15,white wines,0
+1,15,yogurt,19
+1,16,air fresheners candles,0
+1,16,asian foods,5
+1,16,baby accessories,0
+1,16,baby bath body care,0
+1,16,baby food formula,3
+1,16,bakery desserts,0
+1,16,baking ingredients,7
+1,16,baking supplies decor,0
+1,16,beauty,0
+1,16,beers coolers,0
+1,16,body lotions soap,0
+1,16,bread,12
+1,16,breakfast bakery,5
+1,16,breakfast bars pastries,0
+1,16,bulk dried fruits vegetables,0
+1,16,bulk grains rice dried goods,0
+1,16,buns rolls,3
+1,16,butter,2
+1,16,candy chocolate,3
+1,16,canned fruit applesauce,0
+1,16,canned jarred vegetables,6
+1,16,canned meals beans,8
+1,16,canned meat seafood,1
+1,16,cat food care,0
+1,16,cereal,8
+1,16,chips pretzels,24
+1,16,cleaning products,1
+1,16,cocoa drink mixes,0
+1,16,coffee,3
+1,16,cold flu allergy,6
+1,16,condiments,2
+1,16,cookies cakes,8
+1,16,crackers,18
+1,16,cream,3
+1,16,deodorants,0
+1,16,diapers wipes,1
+1,16,digestion,0
+1,16,dish detergents,0
+1,16,dog food care,1
+1,16,doughs gelatins bake mixes,2
+1,16,dry pasta,4
+1,16,eggs,10
+1,16,energy granola bars,14
+1,16,energy sports drinks,2
+1,16,eye ear care,0
+1,16,facial care,0
+1,16,feminine care,2
+1,16,first aid,0
+1,16,food storage,1
+1,16,fresh dips tapenades,6
+1,16,fresh fruits,53
+1,16,fresh herbs,4
+1,16,fresh pasta,0
+1,16,fresh vegetables,66
+1,16,frozen appetizers sides,5
+1,16,frozen breads doughs,0
+1,16,frozen breakfast,9
+1,16,frozen dessert,0
+1,16,frozen juice,0
+1,16,frozen meals,0
+1,16,frozen meat seafood,1
+1,16,frozen pizza,5
+1,16,frozen produce,12
+1,16,frozen vegan vegetarian,3
+1,16,fruit vegetable snacks,5
+1,16,grains rice dried goods,4
+1,16,granola,0
+1,16,hair care,0
+1,16,honeys syrups nectars,1
+1,16,hot cereal pancake mixes,5
+1,16,hot dogs bacon sausage,6
+1,16,ice cream ice,7
+1,16,ice cream toppings,0
+1,16,indian foods,0
+1,16,instant foods,6
+1,16,juice nectars,4
+1,16,kitchen supplies,1
+1,16,kosher foods,0
+1,16,latino foods,2
+1,16,laundry,3
+1,16,lunch meat,12
+1,16,marinades meat preparation,1
+1,16,meat counter,3
+1,16,milk,9
+1,16,mint gum,0
+1,16,missing,0
+1,16,more household,1
+1,16,muscles joints pain relief,1
+1,16,nuts seeds dried fruit,9
+1,16,oils vinegars,4
+1,16,oral hygiene,0
+1,16,other,0
+1,16,other creams cheeses,3
+1,16,packaged cheese,15
+1,16,packaged meat,1
+1,16,packaged poultry,2
+1,16,packaged produce,3
+1,16,packaged seafood,0
+1,16,packaged vegetables fruits,33
+1,16,paper goods,5
+1,16,pasta sauce,9
+1,16,pickled goods olives,2
+1,16,plates bowls cups flatware,0
+1,16,popcorn jerky,4
+1,16,poultry counter,4
+1,16,prepared meals,1
+1,16,prepared soups salads,1
+1,16,preserved dips spreads,0
+1,16,protein meal replacements,0
+1,16,red wines,0
+1,16,refrigerated,7
+1,16,refrigerated pudding desserts,0
+1,16,salad dressing toppings,2
+1,16,seafood counter,1
+1,16,shave needs,1
+1,16,skin care,0
+1,16,soap,3
+1,16,soft drinks,4
+1,16,soup broth bouillon,7
+1,16,soy lactosefree,16
+1,16,specialty cheeses,1
+1,16,specialty wines champagnes,0
+1,16,spices seasonings,5
+1,16,spirits,0
+1,16,spreads,7
+1,16,tea,2
+1,16,tofu meat alternatives,5
+1,16,tortillas flat bread,3
+1,16,trail mix snack mix,4
+1,16,trash bags liners,2
+1,16,vitamins supplements,3
+1,16,water seltzer sparkling water,8
+1,16,white wines,0
+1,16,yogurt,26
+1,17,air fresheners candles,0
+1,17,asian foods,1
+1,17,baby accessories,0
+1,17,baby bath body care,0
+1,17,baby food formula,1
+1,17,bakery desserts,0
+1,17,baking ingredients,4
+1,17,baking supplies decor,0
+1,17,beauty,0
+1,17,beers coolers,0
+1,17,body lotions soap,0
+1,17,bread,6
+1,17,breakfast bakery,5
+1,17,breakfast bars pastries,2
+1,17,bulk dried fruits vegetables,0
+1,17,bulk grains rice dried goods,0
+1,17,buns rolls,2
+1,17,butter,1
+1,17,candy chocolate,3
+1,17,canned fruit applesauce,2
+1,17,canned jarred vegetables,1
+1,17,canned meals beans,7
+1,17,canned meat seafood,4
+1,17,cat food care,0
+1,17,cereal,4
+1,17,chips pretzels,15
+1,17,cleaning products,0
+1,17,cocoa drink mixes,0
+1,17,coffee,5
+1,17,cold flu allergy,0
+1,17,condiments,6
+1,17,cookies cakes,2
+1,17,crackers,7
+1,17,cream,7
+1,17,deodorants,0
+1,17,diapers wipes,0
+1,17,digestion,0
+1,17,dish detergents,1
+1,17,dog food care,0
+1,17,doughs gelatins bake mixes,0
+1,17,dry pasta,4
+1,17,eggs,7
+1,17,energy granola bars,8
+1,17,energy sports drinks,0
+1,17,eye ear care,0
+1,17,facial care,0
+1,17,feminine care,0
+1,17,first aid,0
+1,17,food storage,0
+1,17,fresh dips tapenades,5
+1,17,fresh fruits,57
+1,17,fresh herbs,7
+1,17,fresh pasta,1
+1,17,fresh vegetables,56
+1,17,frozen appetizers sides,3
+1,17,frozen breads doughs,0
+1,17,frozen breakfast,5
+1,17,frozen dessert,1
+1,17,frozen juice,0
+1,17,frozen meals,4
+1,17,frozen meat seafood,1
+1,17,frozen pizza,5
+1,17,frozen produce,13
+1,17,frozen vegan vegetarian,3
+1,17,fruit vegetable snacks,7
+1,17,grains rice dried goods,1
+1,17,granola,2
+1,17,hair care,0
+1,17,honeys syrups nectars,0
+1,17,hot cereal pancake mixes,1
+1,17,hot dogs bacon sausage,4
+1,17,ice cream ice,15
+1,17,ice cream toppings,0
+1,17,indian foods,0
+1,17,instant foods,2
+1,17,juice nectars,8
+1,17,kitchen supplies,0
+1,17,kosher foods,0
+1,17,latino foods,0
+1,17,laundry,0
+1,17,lunch meat,10
+1,17,marinades meat preparation,3
+1,17,meat counter,3
+1,17,milk,19
+1,17,mint gum,0
+1,17,missing,4
+1,17,more household,0
+1,17,muscles joints pain relief,0
+1,17,nuts seeds dried fruit,7
+1,17,oils vinegars,3
+1,17,oral hygiene,0
+1,17,other,2
+1,17,other creams cheeses,3
+1,17,packaged cheese,18
+1,17,packaged meat,0
+1,17,packaged poultry,3
+1,17,packaged produce,5
+1,17,packaged seafood,0
+1,17,packaged vegetables fruits,33
+1,17,paper goods,3
+1,17,pasta sauce,6
+1,17,pickled goods olives,1
+1,17,plates bowls cups flatware,0
+1,17,popcorn jerky,4
+1,17,poultry counter,0
+1,17,prepared meals,3
+1,17,prepared soups salads,0
+1,17,preserved dips spreads,2
+1,17,protein meal replacements,0
+1,17,red wines,0
+1,17,refrigerated,9
+1,17,refrigerated pudding desserts,1
+1,17,salad dressing toppings,4
+1,17,seafood counter,1
+1,17,shave needs,0
+1,17,skin care,0
+1,17,soap,0
+1,17,soft drinks,4
+1,17,soup broth bouillon,10
+1,17,soy lactosefree,15
+1,17,specialty cheeses,1
+1,17,specialty wines champagnes,0
+1,17,spices seasonings,0
+1,17,spirits,0
+1,17,spreads,9
+1,17,tea,2
+1,17,tofu meat alternatives,2
+1,17,tortillas flat bread,6
+1,17,trail mix snack mix,1
+1,17,trash bags liners,2
+1,17,vitamins supplements,1
+1,17,water seltzer sparkling water,12
+1,17,white wines,0
+1,17,yogurt,26
+1,18,air fresheners candles,0
+1,18,asian foods,1
+1,18,baby accessories,0
+1,18,baby bath body care,0
+1,18,baby food formula,0
+1,18,bakery desserts,2
+1,18,baking ingredients,9
+1,18,baking supplies decor,0
+1,18,beauty,0
+1,18,beers coolers,0
+1,18,body lotions soap,0
+1,18,bread,7
+1,18,breakfast bakery,2
+1,18,breakfast bars pastries,0
+1,18,bulk dried fruits vegetables,0
+1,18,bulk grains rice dried goods,2
+1,18,buns rolls,4
+1,18,butter,2
+1,18,candy chocolate,2
+1,18,canned fruit applesauce,0
+1,18,canned jarred vegetables,9
+1,18,canned meals beans,10
+1,18,canned meat seafood,0
+1,18,cat food care,2
+1,18,cereal,7
+1,18,chips pretzels,10
+1,18,cleaning products,1
+1,18,cocoa drink mixes,0
+1,18,coffee,6
+1,18,cold flu allergy,0
+1,18,condiments,8
+1,18,cookies cakes,1
+1,18,crackers,6
+1,18,cream,3
+1,18,deodorants,0
+1,18,diapers wipes,0
+1,18,digestion,0
+1,18,dish detergents,1
+1,18,dog food care,0
+1,18,doughs gelatins bake mixes,1
+1,18,dry pasta,7
+1,18,eggs,6
+1,18,energy granola bars,3
+1,18,energy sports drinks,3
+1,18,eye ear care,1
+1,18,facial care,0
+1,18,feminine care,0
+1,18,first aid,0
+1,18,food storage,0
+1,18,fresh dips tapenades,5
+1,18,fresh fruits,49
+1,18,fresh herbs,5
+1,18,fresh pasta,1
+1,18,fresh vegetables,72
+1,18,frozen appetizers sides,4
+1,18,frozen breads doughs,0
+1,18,frozen breakfast,3
+1,18,frozen dessert,1
+1,18,frozen juice,0
+1,18,frozen meals,6
+1,18,frozen meat seafood,0
+1,18,frozen pizza,7
+1,18,frozen produce,10
+1,18,frozen vegan vegetarian,6
+1,18,fruit vegetable snacks,0
+1,18,grains rice dried goods,7
+1,18,granola,0
+1,18,hair care,2
+1,18,honeys syrups nectars,2
+1,18,hot cereal pancake mixes,5
+1,18,hot dogs bacon sausage,6
+1,18,ice cream ice,3
+1,18,ice cream toppings,0
+1,18,indian foods,4
+1,18,instant foods,3
+1,18,juice nectars,5
+1,18,kitchen supplies,0
+1,18,kosher foods,0
+1,18,latino foods,1
+1,18,laundry,1
+1,18,lunch meat,10
+1,18,marinades meat preparation,1
+1,18,meat counter,0
+1,18,milk,12
+1,18,mint gum,1
+1,18,missing,4
+1,18,more household,0
+1,18,muscles joints pain relief,0
+1,18,nuts seeds dried fruit,4
+1,18,oils vinegars,4
+1,18,oral hygiene,0
+1,18,other,1
+1,18,other creams cheeses,3
+1,18,packaged cheese,9
+1,18,packaged meat,1
+1,18,packaged poultry,3
+1,18,packaged produce,4
+1,18,packaged seafood,1
+1,18,packaged vegetables fruits,27
+1,18,paper goods,2
+1,18,pasta sauce,4
+1,18,pickled goods olives,5
+1,18,plates bowls cups flatware,0
+1,18,popcorn jerky,1
+1,18,poultry counter,0
+1,18,prepared meals,3
+1,18,prepared soups salads,0
+1,18,preserved dips spreads,2
+1,18,protein meal replacements,0
+1,18,red wines,1
+1,18,refrigerated,3
+1,18,refrigerated pudding desserts,0
+1,18,salad dressing toppings,2
+1,18,seafood counter,1
+1,18,shave needs,0
+1,18,skin care,0
+1,18,soap,2
+1,18,soft drinks,5
+1,18,soup broth bouillon,9
+1,18,soy lactosefree,10
+1,18,specialty cheeses,0
+1,18,specialty wines champagnes,0
+1,18,spices seasonings,15
+1,18,spirits,0
+1,18,spreads,7
+1,18,tea,2
+1,18,tofu meat alternatives,3
+1,18,tortillas flat bread,4
+1,18,trail mix snack mix,0
+1,18,trash bags liners,2
+1,18,vitamins supplements,0
+1,18,water seltzer sparkling water,7
+1,18,white wines,0
+1,18,yogurt,23
+1,19,air fresheners candles,0
+1,19,asian foods,0
+1,19,baby accessories,0
+1,19,baby bath body care,0
+1,19,baby food formula,0
+1,19,bakery desserts,1
+1,19,baking ingredients,3
+1,19,baking supplies decor,0
+1,19,beauty,0
+1,19,beers coolers,0
+1,19,body lotions soap,1
+1,19,bread,10
+1,19,breakfast bakery,2
+1,19,breakfast bars pastries,0
+1,19,bulk dried fruits vegetables,0
+1,19,bulk grains rice dried goods,0
+1,19,buns rolls,0
+1,19,butter,3
+1,19,candy chocolate,0
+1,19,canned fruit applesauce,0
+1,19,canned jarred vegetables,3
+1,19,canned meals beans,3
+1,19,canned meat seafood,0
+1,19,cat food care,0
+1,19,cereal,7
+1,19,chips pretzels,6
+1,19,cleaning products,0
+1,19,cocoa drink mixes,0
+1,19,coffee,3
+1,19,cold flu allergy,0
+1,19,condiments,4
+1,19,cookies cakes,0
+1,19,crackers,2
+1,19,cream,2
+1,19,deodorants,0
+1,19,diapers wipes,0
+1,19,digestion,1
+1,19,dish detergents,1
+1,19,dog food care,0
+1,19,doughs gelatins bake mixes,0
+1,19,dry pasta,2
+1,19,eggs,5
+1,19,energy granola bars,6
+1,19,energy sports drinks,1
+1,19,eye ear care,1
+1,19,facial care,1
+1,19,feminine care,0
+1,19,first aid,0
+1,19,food storage,2
+1,19,fresh dips tapenades,6
+1,19,fresh fruits,28
+1,19,fresh herbs,2
+1,19,fresh pasta,0
+1,19,fresh vegetables,34
+1,19,frozen appetizers sides,2
+1,19,frozen breads doughs,0
+1,19,frozen breakfast,3
+1,19,frozen dessert,0
+1,19,frozen juice,0
+1,19,frozen meals,5
+1,19,frozen meat seafood,2
+1,19,frozen pizza,4
+1,19,frozen produce,3
+1,19,frozen vegan vegetarian,1
+1,19,fruit vegetable snacks,1
+1,19,grains rice dried goods,2
+1,19,granola,2
+1,19,hair care,1
+1,19,honeys syrups nectars,0
+1,19,hot cereal pancake mixes,1
+1,19,hot dogs bacon sausage,5
+1,19,ice cream ice,4
+1,19,ice cream toppings,0
+1,19,indian foods,0
+1,19,instant foods,1
+1,19,juice nectars,3
+1,19,kitchen supplies,2
+1,19,kosher foods,1
+1,19,latino foods,0
+1,19,laundry,0
+1,19,lunch meat,4
+1,19,marinades meat preparation,0
+1,19,meat counter,0
+1,19,milk,9
+1,19,mint gum,0
+1,19,missing,0
+1,19,more household,0
+1,19,muscles joints pain relief,0
+1,19,nuts seeds dried fruit,1
+1,19,oils vinegars,1
+1,19,oral hygiene,0
+1,19,other,0
+1,19,other creams cheeses,6
+1,19,packaged cheese,12
+1,19,packaged meat,0
+1,19,packaged poultry,3
+1,19,packaged produce,0
+1,19,packaged seafood,0
+1,19,packaged vegetables fruits,20
+1,19,paper goods,2
+1,19,pasta sauce,3
+1,19,pickled goods olives,4
+1,19,plates bowls cups flatware,0
+1,19,popcorn jerky,0
+1,19,poultry counter,0
+1,19,prepared meals,0
+1,19,prepared soups salads,0
+1,19,preserved dips spreads,2
+1,19,protein meal replacements,1
+1,19,red wines,2
+1,19,refrigerated,3
+1,19,refrigerated pudding desserts,0
+1,19,salad dressing toppings,5
+1,19,seafood counter,0
+1,19,shave needs,0
+1,19,skin care,0
+1,19,soap,0
+1,19,soft drinks,3
+1,19,soup broth bouillon,3
+1,19,soy lactosefree,10
+1,19,specialty cheeses,1
+1,19,specialty wines champagnes,0
+1,19,spices seasonings,2
+1,19,spirits,0
+1,19,spreads,1
+1,19,tea,5
+1,19,tofu meat alternatives,1
+1,19,tortillas flat bread,1
+1,19,trail mix snack mix,0
+1,19,trash bags liners,0
+1,19,vitamins supplements,0
+1,19,water seltzer sparkling water,15
+1,19,white wines,0
+1,19,yogurt,7
+1,20,air fresheners candles,0
+1,20,asian foods,0
+1,20,baby accessories,0
+1,20,baby bath body care,0
+1,20,baby food formula,0
+1,20,bakery desserts,0
+1,20,baking ingredients,0
+1,20,baking supplies decor,0
+1,20,beauty,0
+1,20,beers coolers,0
+1,20,body lotions soap,0
+1,20,bread,5
+1,20,breakfast bakery,2
+1,20,breakfast bars pastries,1
+1,20,bulk dried fruits vegetables,0
+1,20,bulk grains rice dried goods,0
+1,20,buns rolls,1
+1,20,butter,1
+1,20,candy chocolate,2
+1,20,canned fruit applesauce,2
+1,20,canned jarred vegetables,1
+1,20,canned meals beans,1
+1,20,canned meat seafood,0
+1,20,cat food care,0
+1,20,cereal,1
+1,20,chips pretzels,11
+1,20,cleaning products,1
+1,20,cocoa drink mixes,0
+1,20,coffee,3
+1,20,cold flu allergy,1
+1,20,condiments,0
+1,20,cookies cakes,2
+1,20,crackers,12
+1,20,cream,3
+1,20,deodorants,0
+1,20,diapers wipes,0
+1,20,digestion,0
+1,20,dish detergents,0
+1,20,dog food care,0
+1,20,doughs gelatins bake mixes,0
+1,20,dry pasta,2
+1,20,eggs,2
+1,20,energy granola bars,4
+1,20,energy sports drinks,1
+1,20,eye ear care,0
+1,20,facial care,1
+1,20,feminine care,0
+1,20,first aid,0
+1,20,food storage,0
+1,20,fresh dips tapenades,2
+1,20,fresh fruits,31
+1,20,fresh herbs,1
+1,20,fresh pasta,0
+1,20,fresh vegetables,17
+1,20,frozen appetizers sides,2
+1,20,frozen breads doughs,0
+1,20,frozen breakfast,3
+1,20,frozen dessert,0
+1,20,frozen juice,0
+1,20,frozen meals,4
+1,20,frozen meat seafood,0
+1,20,frozen pizza,1
+1,20,frozen produce,9
+1,20,frozen vegan vegetarian,0
+1,20,fruit vegetable snacks,4
+1,20,grains rice dried goods,0
+1,20,granola,2
+1,20,hair care,0
+1,20,honeys syrups nectars,0
+1,20,hot cereal pancake mixes,0
+1,20,hot dogs bacon sausage,2
+1,20,ice cream ice,17
+1,20,ice cream toppings,0
+1,20,indian foods,0
+1,20,instant foods,2
+1,20,juice nectars,1
+1,20,kitchen supplies,0
+1,20,kosher foods,1
+1,20,latino foods,0
+1,20,laundry,0
+1,20,lunch meat,4
+1,20,marinades meat preparation,0
+1,20,meat counter,0
+1,20,milk,13
+1,20,mint gum,0
+1,20,missing,4
+1,20,more household,0
+1,20,muscles joints pain relief,1
+1,20,nuts seeds dried fruit,1
+1,20,oils vinegars,0
+1,20,oral hygiene,0
+1,20,other,0
+1,20,other creams cheeses,3
+1,20,packaged cheese,9
+1,20,packaged meat,0
+1,20,packaged poultry,0
+1,20,packaged produce,2
+1,20,packaged seafood,1
+1,20,packaged vegetables fruits,20
+1,20,paper goods,1
+1,20,pasta sauce,0
+1,20,pickled goods olives,1
+1,20,plates bowls cups flatware,0
+1,20,popcorn jerky,5
+1,20,poultry counter,1
+1,20,prepared meals,0
+1,20,prepared soups salads,1
+1,20,preserved dips spreads,1
+1,20,protein meal replacements,0
+1,20,red wines,0
+1,20,refrigerated,3
+1,20,refrigerated pudding desserts,0
+1,20,salad dressing toppings,1
+1,20,seafood counter,0
+1,20,shave needs,0
+1,20,skin care,0
+1,20,soap,0
+1,20,soft drinks,4
+1,20,soup broth bouillon,2
+1,20,soy lactosefree,5
+1,20,specialty cheeses,1
+1,20,specialty wines champagnes,0
+1,20,spices seasonings,1
+1,20,spirits,0
+1,20,spreads,2
+1,20,tea,2
+1,20,tofu meat alternatives,1
+1,20,tortillas flat bread,0
+1,20,trail mix snack mix,0
+1,20,trash bags liners,0
+1,20,vitamins supplements,0
+1,20,water seltzer sparkling water,9
+1,20,white wines,1
+1,20,yogurt,9
+1,21,air fresheners candles,0
+1,21,asian foods,2
+1,21,baby accessories,0
+1,21,baby bath body care,0
+1,21,baby food formula,10
+1,21,bakery desserts,0
+1,21,baking ingredients,0
+1,21,baking supplies decor,0
+1,21,beauty,0
+1,21,beers coolers,0
+1,21,body lotions soap,0
+1,21,bread,3
+1,21,breakfast bakery,1
+1,21,breakfast bars pastries,0
+1,21,bulk dried fruits vegetables,0
+1,21,bulk grains rice dried goods,1
+1,21,buns rolls,0
+1,21,butter,3
+1,21,candy chocolate,2
+1,21,canned fruit applesauce,1
+1,21,canned jarred vegetables,4
+1,21,canned meals beans,8
+1,21,canned meat seafood,1
+1,21,cat food care,0
+1,21,cereal,5
+1,21,chips pretzels,4
+1,21,cleaning products,2
+1,21,cocoa drink mixes,0
+1,21,coffee,0
+1,21,cold flu allergy,1
+1,21,condiments,0
+1,21,cookies cakes,0
+1,21,crackers,3
+1,21,cream,1
+1,21,deodorants,0
+1,21,diapers wipes,2
+1,21,digestion,0
+1,21,dish detergents,0
+1,21,dog food care,0
+1,21,doughs gelatins bake mixes,0
+1,21,dry pasta,2
+1,21,eggs,1
+1,21,energy granola bars,1
+1,21,energy sports drinks,0
+1,21,eye ear care,0
+1,21,facial care,0
+1,21,feminine care,0
+1,21,first aid,0
+1,21,food storage,0
+1,21,fresh dips tapenades,3
+1,21,fresh fruits,27
+1,21,fresh herbs,2
+1,21,fresh pasta,0
+1,21,fresh vegetables,32
+1,21,frozen appetizers sides,1
+1,21,frozen breads doughs,0
+1,21,frozen breakfast,1
+1,21,frozen dessert,0
+1,21,frozen juice,0
+1,21,frozen meals,10
+1,21,frozen meat seafood,1
+1,21,frozen pizza,3
+1,21,frozen produce,5
+1,21,frozen vegan vegetarian,3
+1,21,fruit vegetable snacks,3
+1,21,grains rice dried goods,4
+1,21,granola,1
+1,21,hair care,1
+1,21,honeys syrups nectars,0
+1,21,hot cereal pancake mixes,1
+1,21,hot dogs bacon sausage,1
+1,21,ice cream ice,2
+1,21,ice cream toppings,1
+1,21,indian foods,0
+1,21,instant foods,0
+1,21,juice nectars,8
+1,21,kitchen supplies,0
+1,21,kosher foods,0
+1,21,latino foods,0
+1,21,laundry,0
+1,21,lunch meat,2
+1,21,marinades meat preparation,0
+1,21,meat counter,0
+1,21,milk,8
+1,21,mint gum,0
+1,21,missing,1
+1,21,more household,0
+1,21,muscles joints pain relief,0
+1,21,nuts seeds dried fruit,2
+1,21,oils vinegars,1
+1,21,oral hygiene,0
+1,21,other,0
+1,21,other creams cheeses,1
+1,21,packaged cheese,11
+1,21,packaged meat,0
+1,21,packaged poultry,0
+1,21,packaged produce,2
+1,21,packaged seafood,0
+1,21,packaged vegetables fruits,11
+1,21,paper goods,2
+1,21,pasta sauce,0
+1,21,pickled goods olives,1
+1,21,plates bowls cups flatware,0
+1,21,popcorn jerky,0
+1,21,poultry counter,1
+1,21,prepared meals,0
+1,21,prepared soups salads,0
+1,21,preserved dips spreads,0
+1,21,protein meal replacements,0
+1,21,red wines,0
+1,21,refrigerated,11
+1,21,refrigerated pudding desserts,4
+1,21,salad dressing toppings,0
+1,21,seafood counter,0
+1,21,shave needs,0
+1,21,skin care,0
+1,21,soap,0
+1,21,soft drinks,2
+1,21,soup broth bouillon,5
+1,21,soy lactosefree,9
+1,21,specialty cheeses,0
+1,21,specialty wines champagnes,0
+1,21,spices seasonings,3
+1,21,spirits,0
+1,21,spreads,3
+1,21,tea,0
+1,21,tofu meat alternatives,2
+1,21,tortillas flat bread,2
+1,21,trail mix snack mix,0
+1,21,trash bags liners,0
+1,21,vitamins supplements,0
+1,21,water seltzer sparkling water,5
+1,21,white wines,0
+1,21,yogurt,7
+1,22,air fresheners candles,0
+1,22,asian foods,0
+1,22,baby accessories,0
+1,22,baby bath body care,0
+1,22,baby food formula,1
+1,22,bakery desserts,0
+1,22,baking ingredients,0
+1,22,baking supplies decor,0
+1,22,beauty,0
+1,22,beers coolers,0
+1,22,body lotions soap,0
+1,22,bread,1
+1,22,breakfast bakery,2
+1,22,breakfast bars pastries,0
+1,22,bulk dried fruits vegetables,0
+1,22,bulk grains rice dried goods,0
+1,22,buns rolls,0
+1,22,butter,1
+1,22,candy chocolate,3
+1,22,canned fruit applesauce,1
+1,22,canned jarred vegetables,0
+1,22,canned meals beans,1
+1,22,canned meat seafood,1
+1,22,cat food care,0
+1,22,cereal,0
+1,22,chips pretzels,0
+1,22,cleaning products,0
+1,22,cocoa drink mixes,0
+1,22,coffee,0
+1,22,cold flu allergy,0
+1,22,condiments,1
+1,22,cookies cakes,0
+1,22,crackers,5
+1,22,cream,0
+1,22,deodorants,0
+1,22,diapers wipes,0
+1,22,digestion,0
+1,22,dish detergents,0
+1,22,dog food care,0
+1,22,doughs gelatins bake mixes,0
+1,22,dry pasta,0
+1,22,eggs,0
+1,22,energy granola bars,0
+1,22,energy sports drinks,1
+1,22,eye ear care,0
+1,22,facial care,0
+1,22,feminine care,0
+1,22,first aid,0
+1,22,food storage,0
+1,22,fresh dips tapenades,4
+1,22,fresh fruits,8
+1,22,fresh herbs,0
+1,22,fresh pasta,0
+1,22,fresh vegetables,4
+1,22,frozen appetizers sides,0
+1,22,frozen breads doughs,0
+1,22,frozen breakfast,0
+1,22,frozen dessert,0
+1,22,frozen juice,0
+1,22,frozen meals,4
+1,22,frozen meat seafood,0
+1,22,frozen pizza,0
+1,22,frozen produce,2
+1,22,frozen vegan vegetarian,3
+1,22,fruit vegetable snacks,0
+1,22,grains rice dried goods,0
+1,22,granola,0
+1,22,hair care,1
+1,22,honeys syrups nectars,0
+1,22,hot cereal pancake mixes,0
+1,22,hot dogs bacon sausage,0
+1,22,ice cream ice,1
+1,22,ice cream toppings,0
+1,22,indian foods,0
+1,22,instant foods,0
+1,22,juice nectars,0
+1,22,kitchen supplies,0
+1,22,kosher foods,0
+1,22,latino foods,0
+1,22,laundry,0
+1,22,lunch meat,3
+1,22,marinades meat preparation,0
+1,22,meat counter,0
+1,22,milk,1
+1,22,mint gum,0
+1,22,missing,0
+1,22,more household,0
+1,22,muscles joints pain relief,0
+1,22,nuts seeds dried fruit,0
+1,22,oils vinegars,0
+1,22,oral hygiene,1
+1,22,other,0
+1,22,other creams cheeses,1
+1,22,packaged cheese,1
+1,22,packaged meat,0
+1,22,packaged poultry,1
+1,22,packaged produce,0
+1,22,packaged seafood,0
+1,22,packaged vegetables fruits,5
+1,22,paper goods,0
+1,22,pasta sauce,0
+1,22,pickled goods olives,1
+1,22,plates bowls cups flatware,0
+1,22,popcorn jerky,0
+1,22,poultry counter,0
+1,22,prepared meals,0
+1,22,prepared soups salads,0
+1,22,preserved dips spreads,0
+1,22,protein meal replacements,0
+1,22,red wines,0
+1,22,refrigerated,2
+1,22,refrigerated pudding desserts,1
+1,22,salad dressing toppings,1
+1,22,seafood counter,0
+1,22,shave needs,0
+1,22,skin care,0
+1,22,soap,0
+1,22,soft drinks,0
+1,22,soup broth bouillon,1
+1,22,soy lactosefree,2
+1,22,specialty cheeses,1
+1,22,specialty wines champagnes,0
+1,22,spices seasonings,0
+1,22,spirits,0
+1,22,spreads,0
+1,22,tea,0
+1,22,tofu meat alternatives,1
+1,22,tortillas flat bread,0
+1,22,trail mix snack mix,0
+1,22,trash bags liners,0
+1,22,vitamins supplements,1
+1,22,water seltzer sparkling water,3
+1,22,white wines,0
+1,22,yogurt,6
+1,23,air fresheners candles,0
+1,23,asian foods,0
+1,23,baby accessories,0
+1,23,baby bath body care,0
+1,23,baby food formula,0
+1,23,bakery desserts,0
+1,23,baking ingredients,1
+1,23,baking supplies decor,0
+1,23,beauty,0
+1,23,beers coolers,0
+1,23,body lotions soap,0
+1,23,bread,1
+1,23,breakfast bakery,0
+1,23,breakfast bars pastries,0
+1,23,bulk dried fruits vegetables,0
+1,23,bulk grains rice dried goods,0
+1,23,buns rolls,0
+1,23,butter,1
+1,23,candy chocolate,0
+1,23,canned fruit applesauce,0
+1,23,canned jarred vegetables,0
+1,23,canned meals beans,0
+1,23,canned meat seafood,0
+1,23,cat food care,0
+1,23,cereal,0
+1,23,chips pretzels,4
+1,23,cleaning products,0
+1,23,cocoa drink mixes,0
+1,23,coffee,0
+1,23,cold flu allergy,0
+1,23,condiments,0
+1,23,cookies cakes,1
+1,23,crackers,0
+1,23,cream,0
+1,23,deodorants,0
+1,23,diapers wipes,0
+1,23,digestion,0
+1,23,dish detergents,0
+1,23,dog food care,0
+1,23,doughs gelatins bake mixes,0
+1,23,dry pasta,0
+1,23,eggs,1
+1,23,energy granola bars,0
+1,23,energy sports drinks,0
+1,23,eye ear care,0
+1,23,facial care,0
+1,23,feminine care,0
+1,23,first aid,0
+1,23,food storage,0
+1,23,fresh dips tapenades,2
+1,23,fresh fruits,5
+1,23,fresh herbs,0
+1,23,fresh pasta,0
+1,23,fresh vegetables,1
+1,23,frozen appetizers sides,0
+1,23,frozen breads doughs,0
+1,23,frozen breakfast,1
+1,23,frozen dessert,0
+1,23,frozen juice,0
+1,23,frozen meals,0
+1,23,frozen meat seafood,0
+1,23,frozen pizza,0
+1,23,frozen produce,1
+1,23,frozen vegan vegetarian,0
+1,23,fruit vegetable snacks,1
+1,23,grains rice dried goods,0
+1,23,granola,0
+1,23,hair care,2
+1,23,honeys syrups nectars,0
+1,23,hot cereal pancake mixes,0
+1,23,hot dogs bacon sausage,0
+1,23,ice cream ice,0
+1,23,ice cream toppings,0
+1,23,indian foods,0
+1,23,instant foods,0
+1,23,juice nectars,2
+1,23,kitchen supplies,0
+1,23,kosher foods,0
+1,23,latino foods,0
+1,23,laundry,1
+1,23,lunch meat,0
+1,23,marinades meat preparation,0
+1,23,meat counter,0
+1,23,milk,0
+1,23,mint gum,0
+1,23,missing,0
+1,23,more household,0
+1,23,muscles joints pain relief,0
+1,23,nuts seeds dried fruit,0
+1,23,oils vinegars,0
+1,23,oral hygiene,1
+1,23,other,0
+1,23,other creams cheeses,1
+1,23,packaged cheese,1
+1,23,packaged meat,0
+1,23,packaged poultry,0
+1,23,packaged produce,0
+1,23,packaged seafood,0
+1,23,packaged vegetables fruits,0
+1,23,paper goods,1
+1,23,pasta sauce,0
+1,23,pickled goods olives,0
+1,23,plates bowls cups flatware,0
+1,23,popcorn jerky,0
+1,23,poultry counter,0
+1,23,prepared meals,1
+1,23,prepared soups salads,0
+1,23,preserved dips spreads,0
+1,23,protein meal replacements,0
+1,23,red wines,0
+1,23,refrigerated,1
+1,23,refrigerated pudding desserts,0
+1,23,salad dressing toppings,0
+1,23,seafood counter,0
+1,23,shave needs,0
+1,23,skin care,0
+1,23,soap,0
+1,23,soft drinks,1
+1,23,soup broth bouillon,0
+1,23,soy lactosefree,0
+1,23,specialty cheeses,0
+1,23,specialty wines champagnes,0
+1,23,spices seasonings,0
+1,23,spirits,0
+1,23,spreads,1
+1,23,tea,0
+1,23,tofu meat alternatives,0
+1,23,tortillas flat bread,0
+1,23,trail mix snack mix,0
+1,23,trash bags liners,0
+1,23,vitamins supplements,2
+1,23,water seltzer sparkling water,2
+1,23,white wines,0
+1,23,yogurt,3
